@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: bluepanda-chat-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: bluepanda_chat
+      POSTGRES_USER: bluepanda_chat
+      POSTGRES_PASSWORD: bluepanda_chat
+    ports:
+      - "5432:5432"
+    volumes:
+      - bluepanda-chat-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bluepanda_chat -d bluepanda_chat"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  bluepanda-chat-postgres:

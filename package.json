@@ -1,0 +1,33 @@
+{
+  "name": "bluepanda-chat-agent",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=24 <25",
+    "pnpm": ">=9.15.0 <10"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "db:migrate": "pnpm --filter @bluepanda/db db:migrate",
+    "db:up": "docker compose up -d postgres",
+    "dev": "pnpm --parallel -r dev",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "lint": "eslint \"**/*.{ts,tsx}\" --max-warnings=0",
+    "test": "vitest run",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/node": "24.13.3",
+    "eslint": "9.39.5",
+    "globals": "16.5.0",
+    "prettier": "3.9.5",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.65.0",
+    "vitest": "3.2.7"
+  }
+}
