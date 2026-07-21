@@ -55,7 +55,7 @@ Maintain these root-level files after every task completion:
 - `History.md` — append or update completed work, decisions, validation results, blockers encountered, and important repository state changes.
 - `Next_tasks.md` — update the immediate next steps, blockers, queued phase work, and standing constraints.
 
-These files are part of the handoff contract. Keep them factual, current, and concise enough for the next agent session to resume without re-discovering completed work.
+These files are part of the handoff contract. Keep them factual, current, and concise enough for the next agent session to resume without re-discovering completed work. Updates that only record a just-created commit do not need to be amended into that same commit; leave them uncommitted for the next commit to avoid recursive tracking-only amend loops.
 
 ## Quality bar
 

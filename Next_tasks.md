@@ -47,3 +47,8 @@ This file tracks the queued work from the current repository state.
 - Do not invent Blue Panda facts or case-study details.
 - Keep the core engine tenant-neutral.
 - Update `History.md` and `Next_tasks.md` after every completed task.
+
+## Tracking-file commit policy
+
+- Commit-related updates that only record a just-created commit may remain uncommitted for the next commit.
+- Do not amend a commit solely to include tracking-file updates that describe that same commit.

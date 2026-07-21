@@ -86,3 +86,8 @@ This file records completed work in this repository so future agent sessions can
 - Staged all repository source and documentation files.
 - Created local root commit `1e38a09` with message `chore: bootstrap chat agent workspace`.
 - Working tree was clean immediately after commit.
+
+### Continuity commit policy correction
+
+- User clarified that commit-related updates in `History.md` and `Next_tasks.md` do not need to be included in the same commit that they describe.
+- Updated `AGENTS.md` to allow tracking-only updates about a just-created commit to remain uncommitted for the next commit, avoiding recursive amend loops.
